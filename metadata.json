@@ -1,0 +1,6 @@
+{
+  "name": "IDOR Lab: Student Portal",
+  "description": "Interactive cybersecurity training lab demonstrating Broken Access Control and Insecure Direct Object References (IDOR) in a simulated student portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
